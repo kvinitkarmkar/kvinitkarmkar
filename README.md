@@ -4,42 +4,37 @@
 
 ### About
 
-Founder obsessed with building products at the intersection of **adaptive learning systems** and **practical education**. Right now that means helping mining students prepare for their exams, and laying the groundwork for a larger idea: a network that adapts learning to the individual.
+Founder obsessed with building products at the intersection of **adaptive learning systems** and **practical education**. Right now that means **[MinersBuddy](https://www.minersbuddy.in)**, an advanced learning model designed to help miners learn faster, and laying the groundwork for a larger idea: a network that adapts learning to the individual.
 
-I believe in learning by building. &nbsp;[More about me](https://kvinitkarmkar.vercel.app)
+I believe in learning by building. &nbsp;[More about me →](https://kvinitkarmkar.vercel.app)
 
-&nbsp;
-
-### Now
-
-Working on **[MinersBuddy](https://www.minersbuddy.in)**, an advanced learning model designed to help miners learn faster.
-
-&nbsp;
+---
 
 ### Work
 
-| | | |
-|:--|:--|:--|
-| **[MinersBuddy](https://www.minersbuddy.in)** | Mining exams preparation platform | Active |
-| **[Mino](https://mino.minersbuddy.in)** | Mining domain AI expert chat system, built on Graph RAG (semantic search) | Active |
-| **[KnoriX](https://knorix.vercel.app)** | Adaptive Intelligence Delivery Network. Personalizes learning paths from individual patterns and learning styles | Next |
-| **[OnResQ](https://onresq.vercel.app)** | AI-powered emergency response ecosystem. Ambulance corridor alerts for traffic, live vitals streaming, AI hospital routing and express blood delivery | Next |
+<a href="https://www.minersbuddy.in"><img src="./assets/work-minersbuddy.svg" width="480" alt="MinersBuddy"/></a>
 
-&nbsp;
+<a href="https://mino.minersbuddy.in"><img src="./assets/work-mino.svg" width="480" alt="Mino"/></a>
+
+<a href="https://knorix.vercel.app"><img src="./assets/work-knorix.svg" width="480" alt="KnoriX"/></a>
+
+<a href="https://onresq.vercel.app"><img src="./assets/work-onresq.svg" width="480" alt="OnResQ"/></a>
+
+---
 
 ### Open to
 
-Collaborations on EdTech &nbsp;/&nbsp; Adaptive learning systems &nbsp;/&nbsp; Founder challenges and scaling &nbsp;/&nbsp; Capital allocation &nbsp;/&nbsp; Building in India's tech ecosystem
+`EdTech collaborations` `Adaptive learning systems` `Founder challenges and scaling` `Capital allocation` `Building in India's tech ecosystem`
 
-&nbsp;
+---
 
 ### Reach me
 
-<a href="mailto:k.vinitkarmkar@gmail.com"><img src="./assets/icons/mail.svg" height="16" align="absmiddle" alt=""/>&nbsp; Email</a> &nbsp;&nbsp;&nbsp;
-<a href="https://kvinitkarmkar.vercel.app"><img src="./assets/icons/globe.svg" height="16" align="absmiddle" alt=""/>&nbsp; Portfolio</a> &nbsp;&nbsp;&nbsp;
-<a href="https://linkedin.com/in/kvinitkarmkar"><img src="./assets/icons/linkedin.svg" height="16" align="absmiddle" alt=""/>&nbsp; LinkedIn</a> &nbsp;&nbsp;&nbsp;
-<a href="https://x.com/kvinitkarmkar"><img src="./assets/icons/x.svg" height="16" align="absmiddle" alt=""/>&nbsp; X</a>
+<a href="mailto:k.vinitkarmkar@gmail.com"><img src="./assets/btn-email.svg" height="36" alt="Email"/></a>
+<a href="https://kvinitkarmkar.vercel.app"><img src="./assets/btn-portfolio.svg" height="36" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/kvinitkarmkar"><img src="./assets/btn-linkedin.svg" height="36" alt="LinkedIn"/></a>
+<a href="https://x.com/kvinitkarmkar"><img src="./assets/btn-x.svg" height="36" alt="X"/></a>
 
-&nbsp;
+<br/>
 
 <sub>Ship, learn, iterate. &nbsp;·&nbsp; <a href="#top">Back to top</a></sub>
