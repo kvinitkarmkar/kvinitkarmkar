@@ -24,12 +24,6 @@ Working on **[MinersBuddy](https://www.minersbuddy.in)**, an advanced learning m
 
 &nbsp;
 
-### Stack
-
-`React` · `React Native` · `Python` · `FastAPI` · `Supabase` · `MongoDB` · `Docker`
-
-&nbsp;
-
 ### Open to
 
 Collaborations on EdTech &nbsp;/&nbsp; Adaptive learning systems &nbsp;/&nbsp; Founder challenges and scaling &nbsp;/&nbsp; Capital allocation &nbsp;/&nbsp; Building in India's tech ecosystem
